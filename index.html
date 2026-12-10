@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Event Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Campus Events</h1>
+    <p>Discover. Participate. Celebrate.</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#events">Events</a>
+    <a href="#registrations">My Registrations</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Explore Campus Events</h2>
+    <p>Find and register for exciting college activities.</p>
+</section>
+
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="filters">
+        <input type="text" id="search"
+               placeholder="Search events...">
+
+        <select id="category">
+            <option value="All">All Categories</option>
+            <option value="Technical">Technical</option>
+            <option value="Cultural">Cultural</option>
+            <option value="Sports">Sports</option>
+            <option value="Workshop">Workshop</option>
+        </select>
+    </div>
+
+    <div id="eventList" class="event-container"></div>
+</section>
+
+<section id="registrations">
+    <h2>My Registrations</h2>
+    <div id="registrationList"></div>
+</section>
+
+<div id="eventModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="eventTitle"></h2>
+        <p id="eventDescription"></p>
+        <p id="eventDate"></p>
+        <p id="eventVenue"></p>
+
+        <h3>Register for Event</h3>
+
+        <form id="registrationForm">
+            <input type="text" id="studentName"
+                   placeholder="Student Name" required>
+
+            <input type="email" id="studentEmail"
+                   placeholder="Email Address" required>
+
+            <input type="text" id="studentId"
+                   placeholder="College ID" required>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Campus Event Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
